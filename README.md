@@ -152,7 +152,7 @@ Projeto7-CICS-ConsultaClientes
 
 **Andrey Dias Ferreira**
 
-Projeto desenvolvido para fins acadêmicos na disciplina de COBOL/CICS.
+Projeto desenvolvido para estágio profissional de COBOL/CICS.
 
 ---
 
